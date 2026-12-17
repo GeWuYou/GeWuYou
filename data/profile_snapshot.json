@@ -1,0 +1,130 @@
+{
+  "synced_at": "2026-12-17",
+  "github": {
+    "total_contributions": 8584,
+    "total_commits": 6137,
+    "total_prs": 690,
+    "total_issues": 184,
+    "weekly_contributions": [
+      90,
+      101,
+      81,
+      187,
+      83,
+      93,
+      130,
+      138,
+      93,
+      104,
+      90,
+      73,
+      55,
+      135,
+      170,
+      252,
+      298,
+      273,
+      215,
+      156,
+      189,
+      214,
+      227,
+      140,
+      203,
+      149,
+      191,
+      129,
+      173,
+      322,
+      326,
+      266,
+      241,
+      167,
+      197,
+      45,
+      30,
+      3,
+      1,
+      1,
+      9,
+      2,
+      2,
+      23,
+      6,
+      83,
+      195,
+      475,
+      68,
+      568,
+      580,
+      502
+    ],
+    "public_repos": 18,
+    "total_stars": 53,
+    "languages": [
+      {
+        "name": "C#",
+        "percent": 28.0
+      },
+      {
+        "name": "Go",
+        "percent": 25.1
+      },
+      {
+        "name": "TypeScript",
+        "percent": 15.7
+      },
+      {
+        "name": "Vue",
+        "percent": 10.9
+      },
+      {
+        "name": "Python",
+        "percent": 10.3
+      },
+      {
+        "name": "Other",
+        "percent": 10.0
+      }
+    ],
+    "repos": {
+      "GFramework": {
+        "stars": 12,
+        "forks": 5,
+        "language": "C#",
+        "pushed_at": "2026-12-17",
+        "tag": "v3.2.0"
+      },
+      "gewuyou-harness": {
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-17",
+        "tag": ""
+      },
+      "GFramework-Godot-Template": {
+        "stars": 5,
+        "forks": 2,
+        "language": "C#",
+        "pushed_at": "2026-11-22",
+        "tag": "v0.2.0"
+      },
+      "gewuyou-tutorial": {
+        "stars": 11,
+        "forks": 0,
+        "language": "Shell",
+        "pushed_at": "2026-09-12",
+        "tag": ""
+      }
+    }
+  },
+  "nuget": {
+    "package_count": 33,
+    "total_downloads": 528170,
+    "latest_version": "v3.2.0"
+  },
+  "wakatime": {
+    "hours": 5085,
+    "label": "5,085h"
+  }
+}

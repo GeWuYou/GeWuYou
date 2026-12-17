@@ -1,0 +1,42 @@
+name: Update Profile Assets
+
+on:
+  schedule:
+    - cron: '0 2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-profile:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Generate dual-theme profile SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PROFILE_TOKEN: ${{ secrets.PROFILE_TOKEN }}
+        run: python3 scripts/generate_profile.py
+
+      - name: Validate generated assets
+        run: python3 scripts/validate_assets.py
+
+      - name: Commit updated assets if changed
+        run: |
+          if [ -n "$(git status --porcelain assets/ data/)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add assets/ data/profile_snapshot.json
+            git commit -m "chore(profile): refresh live telemetry assets [skip ci]"
+            git push
+          else
+            echo "No profile asset changes to commit."
+          fi
