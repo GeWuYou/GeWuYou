@@ -109,7 +109,7 @@
       <rect width="129" height="58" rx="10" fill="#152033" stroke="#243652" stroke-width="1"/>
       <rect x="12" y="0.5" width="26" height="2" rx="1" fill="#38BDF8" fill-opacity="0.85"/>
       <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" letter-spacing="0.6" fill="#667994">YEARLY CONTRIBS</text>
-      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#38BDF8">8,584</text>
+      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#38BDF8">8,585</text>
       <text x="12" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.2" fill="#93A5BC">6.1K commits · 690 PRs</text>
     </g>
     <g transform="translate(314, 174)">
