@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-17",
+  "synced_at": "2026-12-18",
   "github": {
-    "total_contributions": 8585,
-    "total_commits": 6138,
-    "total_prs": 690,
-    "total_issues": 184,
+    "total_contributions": 9626,
+    "total_commits": 6142,
+    "total_prs": 691,
+    "total_issues": 185,
     "weekly_contributions": [
       90,
       101,
@@ -50,14 +50,14 @@
       2,
       2,
       23,
-      6,
-      83,
-      195,
-      475,
-      68,
-      568,
-      580,
-      503
+      41,
+      156,
+      281,
+      949,
+      250,
+      601,
+      629,
+      612
     ],
     "public_repos": 18,
     "total_stars": 53,
@@ -93,7 +93,7 @@
         "forks": 5,
         "language": "C#",
         "pushed_at": "2026-12-17",
-        "tag": "v3.2.0"
+        "tag": "v3.2.1"
       },
       "gewuyou-harness": {
         "stars": 2,
@@ -120,8 +120,8 @@
   },
   "nuget": {
     "package_count": 33,
-    "total_downloads": 528170,
-    "latest_version": "v3.2.0"
+    "total_downloads": 537046,
+    "latest_version": "v3.2.1"
   },
   "wakatime": {
     "hours": 5085,
