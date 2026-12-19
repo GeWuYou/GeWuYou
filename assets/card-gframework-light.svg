@@ -31,7 +31,7 @@
 
     <g transform="translate(340, 23)">
       <rect width="58" height="20" rx="10" fill="#FFFFFF" stroke="#D2DEEC" stroke-width="1"/>
-      <text x="29.0" y="13.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#475569">v3.2.1</text>
+      <text x="29.0" y="13.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#475569">v3.4.0</text>
     </g>
 
     <!-- Title & Description -->
@@ -42,7 +42,7 @@
     <!-- Footer Telemetry Row -->
     <line x1="20" y1="125" x2="398" y2="125" stroke="#D2DEEC" stroke-width="1" stroke-opacity="0.70"/>
     <circle cx="25" cy="141.5" r="3.8" fill="#6D28D9"/>
-    <text x="34" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" fill="#475569">C#  ·  ★ 12  ·  ⑂ 5  ·  <tspan fill="#0284C7" font-weight="600">537.0K+ NuGet</tspan></text>
+    <text x="34" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" fill="#475569">C#  ·  ★ 12  ·  ⑂ 5  ·  <tspan fill="#0284C7" font-weight="600">550.8K+ NuGet</tspan></text>
     <text x="398" y="145" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" font-weight="600" fill="#0284C7">docs ↗</text>
   </g>
   <rect x="1" y="1" width="416" height="156" rx="14" fill="none" stroke="#D4DFEC" stroke-width="1.2"/>

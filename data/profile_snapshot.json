@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-18",
+  "synced_at": "2026-12-19",
   "github": {
-    "total_contributions": 9626,
-    "total_commits": 6142,
-    "total_prs": 691,
-    "total_issues": 185,
+    "total_contributions": 9797,
+    "total_commits": 6171,
+    "total_prs": 699,
+    "total_issues": 189,
     "weekly_contributions": [
       90,
       101,
@@ -57,34 +57,34 @@
       250,
       601,
       629,
-      612
+      783
     ],
-    "public_repos": 18,
+    "public_repos": 19,
     "total_stars": 53,
     "languages": [
       {
         "name": "C#",
-        "percent": 27.9
+        "percent": 27.3
       },
       {
         "name": "Go",
-        "percent": 25.0
+        "percent": 25.8
       },
       {
         "name": "TypeScript",
-        "percent": 15.7
+        "percent": 16.3
       },
       {
         "name": "Vue",
-        "percent": 10.9
+        "percent": 10.6
       },
       {
         "name": "Python",
-        "percent": 10.4
+        "percent": 10.2
       },
       {
         "name": "Other",
-        "percent": 10.1
+        "percent": 9.8
       }
     ],
     "repos": {
@@ -92,8 +92,8 @@
         "stars": 12,
         "forks": 5,
         "language": "C#",
-        "pushed_at": "2026-12-17",
-        "tag": "v3.2.1"
+        "pushed_at": "2026-12-19",
+        "tag": "v3.4.0"
       },
       "gewuyou-harness": {
         "stars": 2,
@@ -120,8 +120,8 @@
   },
   "nuget": {
     "package_count": 33,
-    "total_downloads": 537046,
-    "latest_version": "v3.2.1"
+    "total_downloads": 550804,
+    "latest_version": "v3.4.0"
   },
   "wakatime": {
     "hours": 5085,
