@@ -42,7 +42,7 @@
     <!-- Footer Telemetry Row -->
     <line x1="20" y1="125" x2="398" y2="125" stroke="#243652" stroke-width="1" stroke-opacity="0.70"/>
     <circle cx="25" cy="141.5" r="3.8" fill="#9B7BFF"/>
-    <text x="34" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" fill="#93A5BC">C#  ·  ★ 12  ·  ⑂ 5  ·  <tspan fill="#38BDF8" font-weight="600">579.9K+ NuGet</tspan></text>
+    <text x="34" y="145" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" fill="#93A5BC">C#  ·  ★ 12  ·  ⑂ 5  ·  <tspan fill="#38BDF8" font-weight="600">584.3K+ NuGet</tspan></text>
     <text x="398" y="145" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.3" font-weight="600" fill="#38BDF8">docs ↗</text>
   </g>
   <rect x="1" y="1" width="416" height="156" rx="14" fill="none" stroke="#22324A" stroke-width="1.2"/>
