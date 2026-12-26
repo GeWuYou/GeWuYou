@@ -102,15 +102,15 @@
       <rect width="129" height="58" rx="10" fill="#FFFFFF" stroke="#D2DEEC" stroke-width="1"/>
       <rect x="12" y="0.5" width="26" height="2" rx="1" fill="#0E7490" fill-opacity="0.85"/>
       <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" letter-spacing="0.6" fill="#64748B">NUGET DOWNLOADS</text>
-      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0E7490">589.4K+</text>
+      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0E7490">594.5K+</text>
       <text x="12" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.2" fill="#475569">33 GFramework pkgs</text>
     </g>
     <g transform="translate(175, 174)">
       <rect width="129" height="58" rx="10" fill="#FFFFFF" stroke="#D2DEEC" stroke-width="1"/>
       <rect x="12" y="0.5" width="26" height="2" rx="1" fill="#0284C7" fill-opacity="0.85"/>
       <text x="12" y="17" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="8.5" font-weight="600" letter-spacing="0.6" fill="#64748B">YEARLY CONTRIBS</text>
-      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0284C7">10,391</text>
-      <text x="12" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.2" fill="#475569">6.3K commits · 771 PRs</text>
+      <text x="12" y="37" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" font-weight="700" fill="#0284C7">10,629</text>
+      <text x="12" y="51" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', sans-serif" font-size="9.2" fill="#475569">6.4K commits · 796 PRs</text>
     </g>
     <g transform="translate(314, 174)">
       <rect width="129" height="58" rx="10" fill="#FFFFFF" stroke="#D2DEEC" stroke-width="1"/>

@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-25",
+  "synced_at": "2026-12-26",
   "github": {
-    "total_contributions": 10391,
-    "total_commits": 6318,
-    "total_prs": 771,
-    "total_issues": 258,
+    "total_contributions": 10629,
+    "total_commits": 6382,
+    "total_prs": 796,
+    "total_issues": 283,
     "weekly_contributions": [
       101,
       81,
@@ -57,43 +57,50 @@
       601,
       629,
       891,
-      526
+      764
     ],
     "public_repos": 19,
-    "total_stars": 53,
+    "total_stars": 52,
     "languages": [
       {
         "name": "Go",
-        "percent": 27.9
+        "percent": 29.1
       },
       {
         "name": "C#",
-        "percent": 26.4
+        "percent": 26.6
       },
       {
         "name": "TypeScript",
-        "percent": 16.9
+        "percent": 16.8
       },
       {
         "name": "Python",
-        "percent": 10.4
+        "percent": 10.0
       },
       {
         "name": "Vue",
-        "percent": 9.5
+        "percent": 9.1
       },
       {
         "name": "Other",
-        "percent": 8.9
+        "percent": 8.4
       }
     ],
     "repos": {
       "GFramework": {
-        "stars": 12,
+        "stars": 11,
         "forks": 5,
         "language": "C#",
-        "pushed_at": "2026-12-25",
+        "pushed_at": "2026-12-26",
         "tag": "v3.8.1"
+      },
+      "gewuyou-harness": {
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-26",
+        "tag": ""
       },
       "GFramework-Godot-Template": {
         "stars": 5,
@@ -101,13 +108,6 @@
         "language": "Python",
         "pushed_at": "2026-12-23",
         "tag": "v1.0.0"
-      },
-      "gewuyou-harness": {
-        "stars": 2,
-        "forks": 0,
-        "language": "Python",
-        "pushed_at": "2026-12-22",
-        "tag": ""
       },
       "gewuyou-tutorial": {
         "stars": 11,
@@ -120,7 +120,7 @@
   },
   "nuget": {
     "package_count": 33,
-    "total_downloads": 589433,
+    "total_downloads": 594536,
     "latest_version": "v3.8.1"
   },
   "wakatime": {
