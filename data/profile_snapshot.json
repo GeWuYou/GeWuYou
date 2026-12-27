@@ -1,12 +1,11 @@
 {
-  "synced_at": "2026-12-26",
+  "synced_at": "2026-12-27",
   "github": {
-    "total_contributions": 10629,
-    "total_commits": 6382,
-    "total_prs": 796,
-    "total_issues": 283,
+    "total_contributions": 10729,
+    "total_commits": 6420,
+    "total_prs": 805,
+    "total_issues": 292,
     "weekly_contributions": [
-      101,
       81,
       187,
       83,
@@ -57,22 +56,23 @@
       601,
       629,
       891,
-      764
+      787,
+      77
     ],
-    "public_repos": 19,
+    "public_repos": 20,
     "total_stars": 52,
     "languages": [
       {
-        "name": "Go",
-        "percent": 29.1
+        "name": "C#",
+        "percent": 29.4
       },
       {
-        "name": "C#",
-        "percent": 26.6
+        "name": "Go",
+        "percent": 28.1
       },
       {
         "name": "TypeScript",
-        "percent": 16.8
+        "percent": 16.1
       },
       {
         "name": "Python",
@@ -80,11 +80,11 @@
       },
       {
         "name": "Vue",
-        "percent": 9.1
+        "percent": 8.5
       },
       {
         "name": "Other",
-        "percent": 8.4
+        "percent": 7.9
       }
     ],
     "repos": {
@@ -92,8 +92,15 @@
         "stars": 11,
         "forks": 5,
         "language": "C#",
+        "pushed_at": "2026-12-27",
+        "tag": "v4.0.0"
+      },
+      "GFramework-Godot-Template": {
+        "stars": 5,
+        "forks": 2,
+        "language": "Python",
         "pushed_at": "2026-12-26",
-        "tag": "v3.8.1"
+        "tag": "v1.2.0"
       },
       "gewuyou-harness": {
         "stars": 2,
@@ -101,13 +108,6 @@
         "language": "Python",
         "pushed_at": "2026-12-26",
         "tag": ""
-      },
-      "GFramework-Godot-Template": {
-        "stars": 5,
-        "forks": 2,
-        "language": "Python",
-        "pushed_at": "2026-12-23",
-        "tag": "v1.0.0"
       },
       "gewuyou-tutorial": {
         "stars": 11,
@@ -119,9 +119,9 @@
     }
   },
   "nuget": {
-    "package_count": 33,
-    "total_downloads": 594536,
-    "latest_version": "v3.8.1"
+    "package_count": 35,
+    "total_downloads": 595498,
+    "latest_version": "v4.0.0"
   },
   "wakatime": {
     "hours": 5085,
