@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-27",
+  "synced_at": "2026-12-28",
   "github": {
-    "total_contributions": 10729,
-    "total_commits": 6420,
-    "total_prs": 805,
-    "total_issues": 292,
+    "total_contributions": 10709,
+    "total_commits": 6358,
+    "total_prs": 814,
+    "total_issues": 295,
     "weekly_contributions": [
       81,
       187,
@@ -57,37 +57,44 @@
       629,
       891,
       787,
-      77
+      147
     ],
-    "public_repos": 20,
+    "public_repos": 21,
     "total_stars": 52,
     "languages": [
       {
-        "name": "C#",
-        "percent": 29.4
+        "name": "Go",
+        "percent": 29.2
       },
       {
-        "name": "Go",
-        "percent": 28.1
+        "name": "C#",
+        "percent": 28.4
       },
       {
         "name": "TypeScript",
-        "percent": 16.1
+        "percent": 17.3
       },
       {
         "name": "Python",
-        "percent": 10.0
+        "percent": 9.1
       },
       {
         "name": "Vue",
-        "percent": 8.5
+        "percent": 8.2
       },
       {
         "name": "Other",
-        "percent": 7.9
+        "percent": 7.8
       }
     ],
     "repos": {
+      "gewuyou-harness": {
+        "stars": 2,
+        "forks": 0,
+        "language": "Python",
+        "pushed_at": "2026-12-28",
+        "tag": ""
+      },
       "GFramework": {
         "stars": 11,
         "forks": 5,
@@ -102,13 +109,6 @@
         "pushed_at": "2026-12-26",
         "tag": "v1.2.0"
       },
-      "gewuyou-harness": {
-        "stars": 2,
-        "forks": 0,
-        "language": "Python",
-        "pushed_at": "2026-12-26",
-        "tag": ""
-      },
       "gewuyou-tutorial": {
         "stars": 11,
         "forks": 0,
@@ -120,7 +120,7 @@
   },
   "nuget": {
     "package_count": 35,
-    "total_downloads": 595498,
+    "total_downloads": 600500,
     "latest_version": "v4.0.0"
   },
   "wakatime": {
