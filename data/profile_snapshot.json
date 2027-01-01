@@ -1,10 +1,10 @@
 {
-  "synced_at": "2026-12-31",
+  "synced_at": "2027-01-01",
   "github": {
-    "total_contributions": 11477,
-    "total_commits": 6730,
-    "total_prs": 938,
-    "total_issues": 402,
+    "total_contributions": 11562,
+    "total_commits": 6738,
+    "total_prs": 939,
+    "total_issues": 403,
     "weekly_contributions": [
       81,
       187,
@@ -57,7 +57,7 @@
       629,
       891,
       787,
-      915
+      1000
     ],
     "public_repos": 21,
     "total_stars": 52,
@@ -76,7 +76,7 @@
       },
       {
         "name": "Python",
-        "percent": 8.6
+        "percent": 8.7
       },
       {
         "name": "Vue",
@@ -84,23 +84,23 @@
       },
       {
         "name": "Other",
-        "percent": 5.8
+        "percent": 5.7
       }
     ],
     "repos": {
+      "GFramework": {
+        "stars": 11,
+        "forks": 5,
+        "language": "C#",
+        "pushed_at": "2026-12-31",
+        "tag": "v5.4.1"
+      },
       "GFramework-Godot-Template": {
         "stars": 5,
         "forks": 2,
         "language": "C#",
         "pushed_at": "2026-12-30",
         "tag": "v2.3.0"
-      },
-      "GFramework": {
-        "stars": 11,
-        "forks": 5,
-        "language": "C#",
-        "pushed_at": "2026-12-30",
-        "tag": "v5.4.0"
       },
       "gewuyou-tutorial": {
         "stars": 11,
@@ -121,7 +121,7 @@
   "nuget": {
     "package_count": 38,
     "total_downloads": 627098,
-    "latest_version": "v5.4.0"
+    "latest_version": "v5.4.1"
   },
   "wakatime": {
     "hours": 5085,

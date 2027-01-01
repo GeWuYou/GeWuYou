@@ -31,7 +31,7 @@
 
     <g transform="translate(340, 23)">
       <rect width="58" height="20" rx="10" fill="#FFFFFF" stroke="#D2DEEC" stroke-width="1"/>
-      <text x="29.0" y="13.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#475569">v5.4.0</text>
+      <text x="29.0" y="13.2" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#475569">v5.4.1</text>
     </g>
 
     <!-- Title & Description -->
